@@ -1,0 +1,52 @@
+# ----- HDL sources to KEEP (not ignore) -----
+# Verilog / SystemVerilog / headers / constraints
+# *.v
+# *.sv
+# *.vh
+# *.sdc
+# CSV truth tables, etc.
+# *.csv
+
+# ----- ModelSim / QuestaSim -----
+# waveform dataset and logs
+*.wlf
+vsim.wlf
+transcript
+wave.do
+# default work library and compiled libs
+work/
+modelsim.ini
+questa.ini
+# project/session files
+*.mpf
+*.cr.mti
+*.mti
+
+# ----- Quartus Prime (databases, caches, outputs) -----
+# database and partition caches (re-generated)
+*.qdb
+*.qpg
+*.qtl
+db/
+incremental_db/
+# build outputs
+output_files/
+# Auto-generated reports and temp
+*.rpt
+*.summary
+*.smsg
+*.qws
+*.qar
+
+# ----- General -----
+*.bak
+*.tmp
+*.log
+
+# IDE junk
+.idea/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db

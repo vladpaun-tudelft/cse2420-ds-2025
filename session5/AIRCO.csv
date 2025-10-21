@@ -1,0 +1,39 @@
+# Copyright (C) 1991-2013 Altera Corporation
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, Altera MegaCore Function License 
+# Agreement, or other applicable license agreement, including, 
+# without limitation, that your use is for the sole purpose of 
+# programming logic devices manufactured by Altera and sold by 
+# Altera or its authorized distributors.  Please refer to the 
+# applicable agreement for further details.
+
+# Quartus II 64-Bit Version 13.1.0 Build 162 10/23/2013 SJ Web Edition
+# File: H:\altera projects\airco DE2\AIRCO.csv
+# Generated on: Thu Aug 09 14:39:54 2018
+
+# Note: The column header names should not be changed if you wish to import this .csv file into the Quartus II software.
+
+To,Direction,Location,I/O Bank,VREF Group,I/O Standard,Reserved,Current Strength,Slew Rate,Differential Pair
+clk,Unknown,PIN_G21,6,B6_N1,,,,,
+cool,Unknown,PIN_R14,4,B4_N0,,,,,
+E,Unknown,PIN_H6,1,B1_N0,,,,,
+G,Unknown,PIN_J6,1,B1_N0,,,,,
+heat,Unknown,PIN_T14,4,B4_N0,,,,,
+off,Unknown,PIN_U12,4,B4_N1,,,,,
+reset,Unknown,PIN_F1,1,B1_N0,,,,,
+service,Unknown,PIN_T12,4,B4_N1,,,,,
+Tin[7],Unknown,PIN_Y17,4,B4_N0,,,,,
+Tin[6],Unknown,PIN_W17,4,B4_N0,,,,,
+Tin[5],Unknown,PIN_U15,4,B4_N0,,,,,
+Tin[4],Unknown,PIN_T15,4,B4_N0,,,,,
+Tin[3],Unknown,PIN_W15,4,B4_N0,,,,,
+Tin[2],Unknown,PIN_V15,4,B4_N0,,,,,
+Tin[1],Unknown,PIN_AA7,3,B3_N0,,,,,
+Tin[0],Unknown,PIN_AB7,3,B3_N0,,,,,
+W,Unknown,PIN_H5,1,B1_N0,,,,,
+Z,Unknown,PIN_G4,1,B1_N0,,,,,
